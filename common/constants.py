@@ -1,5 +1,5 @@
 DATA_FOLDER = './data'
-EMOTIONS = ["angry", "disgust", "fear", "happy", "sad", "surprise", "neutral"]
+EMOTIONS = ["anger", "disgust", "fear", "happiness", "sadness", "surprise", "neutral"]
 
 STEP_MS = 100
 
