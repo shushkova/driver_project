@@ -1,7 +1,7 @@
 [project]
 name = "thesis-code"
 version = "0.1.0"
-description = ""
+description = "Обнаружение манёвров по GNSS и эмоциональные реакции водителя (код диссертации)"
 authors = [
     {name = "vvshu",email = "shushkova.vv@gmail.com"}
 ]
