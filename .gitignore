@@ -1,4 +1,15 @@
-/maneuver_classifier/maneuver_classification/metrics_data/
-/maneuver_classifier/maneuver_classification/plot_data/
-/maneuver_classifier/maneuver_classification/raw_data/
-/maneuver_classifier/maneuver_classification/transformed_data/
+__pycache__/
+*.pyc
+.idea/
+.venv/
+.DS_Store
+app.log
+
+# данные и результаты не публикуются
+data/
+results/
+*.csv
+*.png
+*.pdf
+*.mp4
+*.h5
