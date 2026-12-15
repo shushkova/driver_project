@@ -7,7 +7,7 @@ from numpy import cos, sin, arcsin, sqrt
 from scipy import interpolate
 
 
-from ruptures_calc.angles.angles import get_angles
+from src.maneuvers.angles.angles import get_angles
 
 STEP_MS = 100
 class InvalidSpeedValues(Exception):
@@ -148,9 +148,6 @@ class TripManeuverDataAggregator:
         # coordinates['z'] = [random.uniform(0.05, 0.2) for x in range(coordinates.shape[0])] # todo return
         coordinates['z'] = 0
         df = pd.concat([df, coordinates], axis=1, join="inner")
-        # file_path = "/Users/vvshu/PycharmProjects/driver_project/resources/pipeline/pretransformed/data/maneuver_template/raw/5257-turn_left_1659018130487_extended.csv"
-        # os.makedirs(os.path.dirname(file_path), exist_ok=True)
-        # df.to_csv(file_path, index_label='index')
 
         coordinates_delta = df.join(
             df.shift(-1), how='left', rsuffix='-next'
